@@ -1,0 +1,5 @@
+2026/07/06-15:12:29.130 861c Creating DB D:\LuizNazareth\ProcessoSeletivoFlexLiving\.edgetmp\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/07/06-15:12:30.716 861c Reusing MANIFEST D:\LuizNazareth\ProcessoSeletivoFlexLiving\.edgetmp\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/07/06-15:12:42.195 73d0 Level-0 table #5: started
+2026/07/06-15:12:42.346 73d0 Level-0 table #5: 682901 bytes OK
+2026/07/06-15:12:42.409 73d0 Delete type=0 #3
